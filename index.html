@@ -1,41 +1,91 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta charset="UTF-8">
-<meta name="author" content="Stefan Zetzsche">
-<meta name="keywords" content="Stefan Zetzsche, Zetzsche, Stefan, UCL, Computer Science, PhD, PPLV, Math, Hamburg, London, AWS, Amazon, Automated Reasoning">
-<meta name="description" content="Stefan Zetzsche is an Applied Scientist in the Automated Reasoning Group of Amazon Web Services.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stefan Zetzsche</title>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond&display=swap" rel="stylesheet">
-<link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/cmu-typewriter" type="text/css"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400&display=swap" rel="stylesheet">
-<link href="style.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<script>
+try { document.documentElement.dataset.theme = localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (_) {}
+</script>
+<style>
+:root { color-scheme: light; --background: #fff7ef; --text: #111; }
+:root[data-theme="dark"] { color-scheme: dark; --background: #1f1e1d; --text: #eeeae2; }
+.profile-heading h1 { margin-bottom: 0; }
+.profile-heading + p { margin-top: 1.4em; }
+.profile-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; }
+.theme-switch { flex: 0 0 auto; width: 40px; height: 22px; border: 1px solid var(--text); border-radius: 20px; background: transparent; padding: 3px; cursor: pointer; align-self: center; margin-bottom: 0; }
+.theme-switch span { display: block; width: 14px; height: 14px; border-radius: 50%; background: var(--text); transition: transform 150ms; }
+:root[data-theme="dark"] .theme-switch span { transform: translateX(18px); }
+.theme-switch:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) { .theme-switch span { transition: none; } }
+
+body { margin: 24px 20px 32px; background: var(--background); color: var(--text); font: 400 18pt/1.45 "EB Garamond", Georgia, serif; }
+.columns { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; max-width: 42.1875rem; margin: 0 auto; }
+section { min-width: 0; margin: 0; padding: 0; }
+h1, h2 { margin: 0 0 0.8em; text-align: left; font-family: inherit; font-size: 1.15em; line-height: 1.2; font-weight: 500; }
+h1 { font-size: 1.35em; font-weight: 600; }
+h2 { font-weight: 600; }
+strong, b { font-weight: 500; }
+.news strong { font-weight: 500; }
+ul { padding-left: 20px; }
+li p { line-height: 1.4; }
+a:link, a:visited { color: var(--text); font-weight: 400; text-decoration: underline; }
+a:hover { color: var(--text); text-decoration: underline; }
+.news li { margin-bottom: 22px; line-height: 1.4; }
+@media (max-width: 700px) { body { margin: 16px 16px 20px; } .columns { grid-template-columns: 1fr; gap: 24px; } }
+</style>
 </head>
 <body>
 
-<div id="navicontainer">
-<div id="navi">
-<div id="naviinside">
-Stefan Zetzsche
-</div>
-</div>
-</div>
-
-<div id="outer">
-<div class="container" id="overview">
-<h2>Overview</h2>
-<img src="self.jpg" alt="Self portrait" id="self" />
-<p id="intro">
-I am a Senior Applied Scientist with the <a href="https://aws.amazon.com/security/provable-security/">Automated Reasoning Group</a> at <a href="https://aws.amazon.com">Amazon Web Services</a>. I am also a Visiting Researcher at <a href="https://www.ucl.ac.uk">University College London</a>.
-<br><br>
-I earned my PhD in Computer Science from <a href="https://www.ucl.ac.uk">University College London</a>, in the <a href="http://pplv.cs.ucl.ac.uk/welcome/">Programming Principles, Logic, and Verification Group</a>, under the supervision of <a href="https://alexandrasilva.org">Alexandra Silva</a>.
-During my doctoral studies, I interned with the <a href="https://hacklang.org/">Hack</a> team at <a href="https://about.meta.com">Meta</a> and with the <a href="https://aws.amazon.com/security/provable-security/">Automated Reasoning Group</a> at <a href="https://aws.amazon.com">Amazon Web Services</a>.
-<br><br>
-You can reach me via <a href="mailto:stefanzetzsche@gmail.com">email</a> or find me on <a href="https://www.linkedin.com/in/stefan-zetzsche-881555168">LinkedIn</a>, <a href="https://scholar.google.com/citations?user=xzdy3VEAAAAJ&hl=en">Google Scholar</a>, and <a href="https://github.com/stefanzetzsche">GitHub</a>. My full CV is available <a href="cv.pdf">here</a>.
-</p>
-</div>
-</div>
-
+<main class="columns">
+<section>
+<div class="profile-heading"><h1>Stefan Zetzsche</h1><button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Night mode"><span aria-hidden="true"></span></button></div>
+<p>I am a Senior Applied Scientist with the <a href="https://aws.amazon.com/what-is/automated-reasoning/">Automated Reasoning Group</a> at Amazon Web Services, where I work on AI safety and reliability. I am also a Visiting Researcher at University College London.</p>
+<p>I earned my PhD in Computer Science from University College London, in the <a href="https://www.ucl.ac.uk/engineering/computer-science/research/research-groups-and-centres/programming-principles-logic-and-verification-group">Programming Principles, Logic, and Verification Group</a>, under the supervision of <a href="https://alexandrasilva.org/">Alexandra Silva</a>. During my doctoral studies, I interned with the <a href="https://hacklang.org/">Hack</a> language team at Meta and with the Automated Reasoning Group at Amazon Web Services.</p>
+<p>You can contact me by <a href="mailto:stefanzetzsche@gmail.com">email</a> or find me on <a href="https://www.linkedin.com/in/stefan-zetzsche-881555168">LinkedIn</a> and <a href="https://scholar.google.com/citations?user=xzdy3VEAAAAJ&amp;hl=en">Google Scholar</a>. My full CV is available <a href="cv.pdf">here</a>.</p>
+</section>
+<section>
+<h2>Recent news</h2>
+<ul class="news">
+<li><strong>December 2026:</strong> I will give a talk on <a href="https://aws.amazon.com/blogs/opensource/introducing-dogwood-runtime-verification-for-ai-agents/">Dogwood</a> at the Coalition for AI Assurance (CAIA) seminar at <a href="https://www.safer-ai.org/">SaferAI</a>.</li>
+<li><strong>November 2026:</strong> I gave a talk on <a href="https://arxiv.org/abs/2605.06184">Teaching LLMs Program Semantics via Symbolic Execution Traces</a> at UCL’s SSE seminar.</li>
+<li><strong>October 2026:</strong> I gave a talk on <a href="https://aws.amazon.com/blogs/opensource/introducing-dogwood-runtime-verification-for-ai-agents/">Dogwood</a> at Cornell’s AI4AI seminar.</li>
+<li><strong>October 2026:</strong> I attended the <a href="https://omp.mpi-sws.org/omp-summit/summit.html">Oxford Max Planck Summit</a>.</li>
+<li><strong>September 2026:</strong> I gave a talk on <a href="https://aws.amazon.com/blogs/opensource/introducing-dogwood-runtime-verification-for-ai-agents/">Dogwood</a> at the <a href="https://www.ucl.ac.uk/crest/events/2026/sep/71st-crest-open-workshop-agentic-testing-and-verification">71st CREST Open Workshop on Agentic Testing and Verification</a> at UCL.</li>
+</ul>
+</section>
+<section>
+<h2>Recent publications</h2>
+<ul>
+<li>
+<p>M. Bakšys, S. Zetzsche, O. Bouissou, S. B. Holden. <a href="https://arxiv.org/abs/2512.10187">miniF2F-Dafny: LLM-Guided Mathematical Theorem Proving via Auto-Active Verification</a>. In <i>ICML</i>, 2026.</p>
+</li>
+<li>
+<p>J. Bayer, S. Zetzsche, O. Bouissou, R. Delmas, M. Tautschnig, S. Kong. <a href="https://arxiv.org/abs/2605.06184">Teaching LLMs Program Semantics via Symbolic Execution Traces</a>. In <i>Deep Learning for Code Workshop at ICML</i>, 2026.</p>
+</li>
+<li>
+<p>M. Bakšys, S. Zetzsche, O. Bouissou, S. Kong, R. Delmas. <a href="https://arxiv.org/abs/2512.10173">ATLAS: Automated Toolkit for Large-Scale Verified Code Synthesis</a>. In <i>Deep Learning for Code Workshop at ICML</i>, 2026.</p>
+</li>
+<li>
+<p>D. Banerjee, O. Bouissou, S. Zetzsche. <a href="https://arxiv.org/abs/2601.05385">DafnyPro: LLM-Assisted Automated Verification for Dafny Programs</a>. In <i>Dafny Workshop at POPL</i>, 2026.</p>
+</li>
+<li>
+<p>A. Thakur, J. Lee, G. Tsoukalas, M. Sistla, M. Zhao, S. Zetzsche, G. Durrett, Y. Yue, S. Chaudhuri. <a href="https://arxiv.org/abs/2505.13938">CLEVER: A Curated Benchmark for Formally Verified Code Generation</a>. In <i>NeurIPS</i>, 2025.</p>
+</li>
+</ul>
+</section>
+</main>
+<script>
+const themeSwitch = document.querySelector('.theme-switch');
+function syncThemeSwitch() { themeSwitch.setAttribute('aria-checked', String(document.documentElement.dataset.theme === 'dark')); }
+syncThemeSwitch();
+themeSwitch.addEventListener('click', () => {
+  const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem('theme', theme); } catch (_) {}
+  syncThemeSwitch();
+});
+</script>
 </body>
 </html>
